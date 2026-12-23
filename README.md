@@ -4,7 +4,7 @@ Looking for lost Anglo-Saxon charters in manuscripts that are already online.
 
 A charter is a legal document in which a king, bishop or lord grants land or rights. Some from before 1066 survive only because someone copied them out centuries later. Cambridge's charter specialists say there is ["no doubt whatsoever"](https://kemble.robinson.cam.ac.uk/additions-to-the-corpus/) that more are waiting to be found, most likely in copies made from monastery books that are now lost.
 
-**Status: the first manuscript has been read and holds no pre-1066 charters. The charter extracts found in the printed edition of John Leland's notes are nearly all in the standard catalogue, and the one that is not has already been published. Nothing has been found.**
+**Status: the first manuscript has been read and holds no pre-1066 charters. The charter extracts found in the printed edition of John Leland's notes are nearly all in the standard catalogue, and the one that is not has already been published. A random sample of 30 of his manuscript pages (26 with writing) showed nothing of substance missing from print, so Leland is closed. Nothing has been found.**
 
 **Test result (23 December 2026):** the model found all 12 pages with known charters and raised no false alarms on the other 11. The pages came from two medieval manuscripts in fairly neat book hands. That does not show it can read hurried 17th-century handwriting, which is what most of the candidates are in.
 
